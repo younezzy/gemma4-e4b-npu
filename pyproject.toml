@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemma4-e4b-npu"
+version = "0.1.0"
+description = "Run Gemma 4 E4B on AMD XDNA 2 NPUs via FastFlowLM"
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+gemma4-e4b-npu = "gemma4_e4b_npu.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
